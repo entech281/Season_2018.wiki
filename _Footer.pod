@@ -1,3 +1,4 @@
-=begin html <script>alert(1)</script> end html=***
+=begin html <script>alert(1)</script> end html=
+***
 This is our wiki.
 ***
